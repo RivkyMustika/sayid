@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'id.sayid.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'id.sayid.app'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0'
+    }
+}
